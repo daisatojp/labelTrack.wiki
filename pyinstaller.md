@@ -8,5 +8,5 @@ cd ..
 pip install .
 cd ..\..
 
-pyinstaller DeviceSetupTool.spec
+pyinstaller labelTrack.spec
 ```
